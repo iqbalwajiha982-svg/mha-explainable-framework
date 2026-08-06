@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['microcytic hypochromic rbc', 'normal rbc', 'other rbc']
+
+roboflow:
+  workspace: wajihas-workspace-qze6a
+  project: rbc-anemia-detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/wajihas-workspace-qze6a/rbc-anemia-detection/dataset/1
