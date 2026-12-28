@@ -1,0 +1,2086 @@
+fold,patient_id,fusion,detector
+0,1_a,train,val
+0,3_a,test,test
+0,5_a,train,train
+0,6_a,train,train
+0,7_a,train,train
+0,8_a,train,train
+0,9_a,train,val
+0,10_a,train,val
+0,12_a,test,test
+0,17_a,train,not annotated
+0,21_a,train,not annotated
+0,26_a,train,not annotated
+0,28_a,train,not annotated
+0,30_a,train,not annotated
+0,32_a,train,not annotated
+0,34_a,train,train
+0,35_a,train,not annotated
+0,37_a,test,not annotated
+0,38_a,train,not annotated
+0,39_a,test,not annotated
+0,40_a,train,not annotated
+0,41_a,test,test
+0,43_a,train,train
+0,45_a,train,not annotated
+0,48_a,train,not annotated
+0,50_a,test,not annotated
+0,51_a,train,train
+0,54_a,test,not annotated
+0,56_a,test,not annotated
+0,57_a,train,train
+0,58_a,train,not annotated
+0,59_a,test,not annotated
+0,61_a,train,not annotated
+0,62_a,train,not annotated
+0,65_a,test,test
+0,66_a,train,not annotated
+0,67_a,test,not annotated
+0,68_a,train,train
+0,69_a,train,val
+0,70_a,train,train
+0,72_a,train,train
+0,74_a,train,train
+0,75_a,train,train
+0,80_a,train,not annotated
+0,86_a,train,not annotated
+0,87_a,test,not annotated
+0,88_a,train,not annotated
+0,89_a,train,not annotated
+0,90_a,train,not annotated
+0,91_a,test,not annotated
+0,93_a,train,not annotated
+0,94_a,train,not annotated
+0,95_a,train,not annotated
+0,97_a,train,not annotated
+0,98_a,train,not annotated
+0,102_a,train,not annotated
+0,103_a,train,not annotated
+0,105_a,train,not annotated
+0,108_a,train,not annotated
+0,113_a,train,not annotated
+0,116_a,train,not annotated
+0,150_a,train,not annotated
+0,151_a,train,not annotated
+0,152_a,train,not annotated
+0,154_a,train,not annotated
+0,155_a,train,not annotated
+0,156_a,train,not annotated
+0,158_a,train,not annotated
+0,161_a,train,not annotated
+0,165_a,train,not annotated
+0,166_a,train,not annotated
+0,169_a,train,train
+0,171_a,train,not annotated
+0,172_a,train,not annotated
+0,176_a,train,train
+0,211_a,train,not annotated
+0,212_a,test,not annotated
+0,213_a,train,not annotated
+0,214_a,train,not annotated
+0,215_a,train,not annotated
+0,216_a,test,test
+0,217_a,train,not annotated
+0,219_a,train,not annotated
+0,226_a,train,not annotated
+0,230_a,train,not annotated
+0,232_a,train,not annotated
+0,233_a,train,not annotated
+0,240_a,train,not annotated
+0,241_a,train,not annotated
+0,242_a,train,not annotated
+0,243_a,test,not annotated
+0,244_a,test,not annotated
+0,245_a,test,not annotated
+0,246_a,test,not annotated
+0,248_a,test,not annotated
+0,250_a,train,not annotated
+0,251_a,test,not annotated
+0,253_a,train,not annotated
+0,256_a,train,not annotated
+0,263_a,train,not annotated
+0,264_a,train,train
+0,265_a,train,train
+0,266_a,train,train
+0,268_a,train,train
+0,269_a,train,not annotated
+0,270_a,test,not annotated
+0,272_a,train,not annotated
+0,278_a,train,not annotated
+0,280_a,train,train
+0,283_a,train,not annotated
+0,287_a,test,test
+0,288_a,train,not annotated
+0,291_a,train,val
+0,301_a,train,not annotated
+0,302_a,train,val
+0,303_a,test,not annotated
+0,304_a,test,not annotated
+0,306_a,train,not annotated
+0,308_a,test,not annotated
+0,309_a,train,not annotated
+0,322_a,train,not annotated
+0,323_a,train,not annotated
+0,330_a,train,not annotated
+0,331_a,train,not annotated
+0,332_a,train,not annotated
+0,333_a,train,not annotated
+0,335_a,train,not annotated
+0,336_a,train,not annotated
+0,337_a,test,not annotated
+0,339_a,train,not annotated
+0,340_a,train,not annotated
+0,341_a,train,not annotated
+0,342_a,test,not annotated
+0,343_a,train,not annotated
+0,344_a,train,not annotated
+0,345_a,test,not annotated
+0,346_a,train,not annotated
+0,348_a,test,not annotated
+0,349_a,train,not annotated
+0,350_a,test,not annotated
+0,352_a,train,not annotated
+0,354_a,train,not annotated
+0,357_a,train,not annotated
+0,358_a,train,not annotated
+0,359_a,train,train
+0,360_a,train,train
+0,361_a,train,train
+0,362_a,train,train
+0,363_a,train,val
+0,366_a,train,train
+0,367_a,train,train
+0,369_a,test,test
+0,370_a,train,train
+0,371_a,test,not annotated
+0,372_a,train,not annotated
+0,373_a,train,train
+0,374_a,test,test
+0,384_a,train,not annotated
+0,385_a,train,not annotated
+0,386_a,train,not annotated
+0,387_a,test,not annotated
+0,388_a,train,not annotated
+0,389_a,test,not annotated
+0,390_a,train,not annotated
+0,391_a,train,train
+0,393_a,train,train
+0,394_a,test,test
+0,395_a,train,train
+0,396_a,train,val
+0,397_a,test,test
+0,398_a,train,train
+0,399_a,train,train
+0,400_a,train,not annotated
+0,404_a,train,not annotated
+0,406_a,train,not annotated
+0,407_a,train,not annotated
+0,408_a,test,not annotated
+0,409_a,train,not annotated
+0,410_a,train,not annotated
+0,411_a,test,not annotated
+0,412_a,train,val
+0,413_a,test,test
+0,414_a,train,train
+0,415_a,train,train
+0,416_a,train,val
+0,417_a,train,train
+0,418_a,train,train
+0,420_a,train,train
+0,421_a,train,not annotated
+0,426_a,test,not annotated
+0,427_a,test,not annotated
+0,429_a,train,not annotated
+0,430_a,train,not annotated
+0,431_a,train,not annotated
+0,432_a,test,not annotated
+0,433_a,train,not annotated
+0,434_a,train,not annotated
+0,436_a,train,not annotated
+0,437_a,train,not annotated
+0,439_a,train,not annotated
+0,441_a,train,not annotated
+0,442_a,train,train
+0,443_a,train,train
+0,444_a,train,train
+0,446_a,train,train
+0,447_a,train,train
+0,448_a,train,train
+0,449_a,train,train
+0,450_a,train,not annotated
+0,451_a,train,train
+0,452_a,train,not annotated
+0,454_a,train,not annotated
+0,456_a,train,not annotated
+0,457_a,train,not annotated
+0,458_a,test,not annotated
+0,459_a,train,train
+0,460_a,test,test
+0,461_a,train,train
+0,462_a,train,train
+0,463_a,train,train
+0,464_a,train,train
+0,465_a,train,train
+0,467_a,train,not annotated
+0,469_a,train,val
+0,470_a,test,not annotated
+0,471_a,train,not annotated
+0,472_a,train,not annotated
+0,473_a,test,not annotated
+0,474_a,train,not annotated
+0,475_a,train,not annotated
+0,476_a,train,not annotated
+0,477_a,train,not annotated
+0,478_a,train,not annotated
+0,479_a,train,train
+0,480_a,train,not annotated
+0,481_a,train,train
+0,482_a,train,not annotated
+0,483_a,train,not annotated
+0,484_a,train,not annotated
+0,486_a,train,not annotated
+0,488_a,train,not annotated
+0,489_a,train,not annotated
+0,490_a,test,not annotated
+0,491_a,train,train
+0,493_a,train,not annotated
+0,494_a,train,not annotated
+0,495_a,test,not annotated
+0,496_a,train,not annotated
+0,497_a,train,not annotated
+0,498_a,train,not annotated
+0,1_h,test,not annotated
+0,3_h,test,not annotated
+0,4_h,train,not annotated
+0,6_h,train,not annotated
+0,8_h,train,not annotated
+0,9_h,train,not annotated
+0,10_h,train,not annotated
+0,11_h,train,not annotated
+0,12_h,train,not annotated
+0,14_h,train,not annotated
+0,16_h,train,not annotated
+0,17_h,train,not annotated
+0,20_h,test,not annotated
+0,21_h,train,not annotated
+0,23_h,train,not annotated
+0,24_h,train,not annotated
+0,28_h,train,not annotated
+0,29_h,train,not annotated
+0,30_h,test,not annotated
+0,31_h,train,not annotated
+0,32_h,train,not annotated
+0,35_h,train,not annotated
+0,36_h,train,not annotated
+0,39_h,train,not annotated
+0,41_h,train,not annotated
+0,44_h,test,not annotated
+0,45_h,train,not annotated
+0,46_h,train,not annotated
+0,47_h,train,not annotated
+0,48_h,test,not annotated
+0,50_h,train,not annotated
+0,52_h,train,not annotated
+0,53_h,test,not annotated
+0,54_h,train,not annotated
+0,55_h,test,not annotated
+0,58_h,train,not annotated
+0,62_h,test,not annotated
+0,63_h,train,not annotated
+0,75_h,train,not annotated
+0,94_h,train,not annotated
+0,101_h,test,not annotated
+0,102_h,train,not annotated
+0,105_h,train,not annotated
+0,122_h,train,not annotated
+0,126_h,train,not annotated
+0,128_h,train,not annotated
+0,133_h,test,not annotated
+0,134_h,train,not annotated
+0,135_h,train,not annotated
+0,137_h,train,not annotated
+0,138_h,train,not annotated
+0,139_h,train,not annotated
+0,140_h,train,not annotated
+0,142_h,train,not annotated
+0,143_h,test,not annotated
+0,145_h,train,not annotated
+0,146_h,train,not annotated
+0,148_h,train,not annotated
+0,150_h,train,not annotated
+0,152_h,test,not annotated
+0,157_h,train,not annotated
+0,161_h,train,not annotated
+0,163_h,train,not annotated
+0,164_h,train,not annotated
+0,166_h,train,not annotated
+0,173_h,train,not annotated
+0,174_h,train,not annotated
+0,175_h,train,not annotated
+0,180_h,test,not annotated
+0,182_h,test,not annotated
+0,191_h,train,not annotated
+0,194_h,train,not annotated
+0,196_h,test,not annotated
+0,197_h,train,not annotated
+0,198_h,train,not annotated
+0,199_h,train,not annotated
+0,205_h,train,not annotated
+0,206_h,test,not annotated
+0,207_h,train,not annotated
+0,208_h,test,not annotated
+0,210_h,train,not annotated
+0,211_h,train,not annotated
+0,212_h,train,not annotated
+0,214_h,train,not annotated
+0,219_h,train,not annotated
+0,220_h,train,not annotated
+0,221_h,train,not annotated
+0,222_h,test,not annotated
+0,224_h,test,not annotated
+0,225_h,train,not annotated
+0,226_h,train,not annotated
+0,227_h,train,not annotated
+0,229_h,train,not annotated
+0,230_h,test,not annotated
+0,231_h,train,not annotated
+0,232_h,train,not annotated
+0,233_h,train,not annotated
+0,234_h,test,not annotated
+0,251_h,train,not annotated
+0,258_h,train,not annotated
+0,274_h,train,not annotated
+0,287_h,train,not annotated
+0,300_h,train,not annotated
+0,366_h,test,not annotated
+0,401_h,test,not annotated
+0,403_h,train,not annotated
+0,404_h,train,not annotated
+0,405_h,train,not annotated
+0,406_h,train,not annotated
+0,407_h,train,not annotated
+0,408_h,test,not annotated
+0,409_h,train,not annotated
+0,413_h,train,not annotated
+0,414_h,test,not annotated
+0,415_h,test,not annotated
+0,416_h,train,not annotated
+0,417_h,test,not annotated
+0,418_h,test,not annotated
+0,419_h,train,not annotated
+0,420_h,train,not annotated
+0,425_h,test,not annotated
+0,426_h,train,not annotated
+0,427_h,train,not annotated
+0,428_h,train,not annotated
+0,429_h,train,not annotated
+0,430_h,train,not annotated
+0,431_h,train,not annotated
+0,432_h,train,not annotated
+0,433_h,train,not annotated
+0,434_h,train,not annotated
+0,435_h,train,not annotated
+0,436_h,train,not annotated
+0,438_h,train,not annotated
+0,439_h,train,not annotated
+0,440_h,train,not annotated
+0,441_h,train,not annotated
+0,442_h,train,not annotated
+0,443_h,train,not annotated
+0,444_h,train,not annotated
+0,445_h,train,not annotated
+0,446_h,train,not annotated
+0,447_h,train,not annotated
+0,449_h,train,not annotated
+0,451_h,train,not annotated
+0,452_h,test,not annotated
+0,453_h,train,not annotated
+0,454_h,train,not annotated
+0,455_h,train,not annotated
+0,456_h,train,not annotated
+0,470_h,test,not annotated
+0,475_h,train,not annotated
+0,478_h,train,not annotated
+0,482_h,train,not annotated
+0,483_h,train,not annotated
+0,484_h,train,not annotated
+0,485_h,test,not annotated
+0,486_h,train,not annotated
+0,487_h,train,not annotated
+0,489_h,train,not annotated
+0,490_h,train,not annotated
+0,492_h,test,not annotated
+0,494_h,train,not annotated
+0,495_h,train,not annotated
+0,497_h,train,not annotated
+0,498_h,train,not annotated
+0,499_h,train,not annotated
+0,500_h,train,not annotated
+1,1_a,train,val
+1,3_a,train,train
+1,5_a,test,test
+1,6_a,test,test
+1,7_a,train,val
+1,8_a,train,train
+1,9_a,train,train
+1,10_a,train,train
+1,12_a,train,train
+1,17_a,train,not annotated
+1,21_a,train,not annotated
+1,26_a,train,not annotated
+1,28_a,train,not annotated
+1,30_a,train,not annotated
+1,32_a,test,not annotated
+1,34_a,train,train
+1,35_a,train,not annotated
+1,37_a,train,not annotated
+1,38_a,train,not annotated
+1,39_a,train,not annotated
+1,40_a,train,not annotated
+1,41_a,train,train
+1,43_a,train,train
+1,45_a,test,not annotated
+1,48_a,train,not annotated
+1,50_a,train,not annotated
+1,51_a,test,test
+1,54_a,train,not annotated
+1,56_a,train,not annotated
+1,57_a,train,train
+1,58_a,train,not annotated
+1,59_a,train,not annotated
+1,61_a,train,not annotated
+1,62_a,train,not annotated
+1,65_a,train,train
+1,66_a,train,not annotated
+1,67_a,train,not annotated
+1,68_a,train,train
+1,69_a,train,train
+1,70_a,train,val
+1,72_a,train,train
+1,74_a,test,test
+1,75_a,train,train
+1,80_a,train,not annotated
+1,86_a,train,not annotated
+1,87_a,train,not annotated
+1,88_a,train,not annotated
+1,89_a,test,not annotated
+1,90_a,train,not annotated
+1,91_a,train,not annotated
+1,93_a,train,not annotated
+1,94_a,train,not annotated
+1,95_a,train,not annotated
+1,97_a,train,not annotated
+1,98_a,train,not annotated
+1,102_a,test,not annotated
+1,103_a,train,not annotated
+1,105_a,train,not annotated
+1,108_a,train,not annotated
+1,113_a,train,not annotated
+1,116_a,train,not annotated
+1,150_a,train,not annotated
+1,151_a,train,not annotated
+1,152_a,test,not annotated
+1,154_a,train,not annotated
+1,155_a,train,not annotated
+1,156_a,train,not annotated
+1,158_a,train,not annotated
+1,161_a,train,not annotated
+1,165_a,train,not annotated
+1,166_a,test,not annotated
+1,169_a,train,train
+1,171_a,train,not annotated
+1,172_a,test,not annotated
+1,176_a,train,val
+1,211_a,test,not annotated
+1,212_a,train,not annotated
+1,213_a,train,not annotated
+1,214_a,test,not annotated
+1,215_a,test,not annotated
+1,216_a,train,train
+1,217_a,test,not annotated
+1,219_a,train,not annotated
+1,226_a,train,not annotated
+1,230_a,train,not annotated
+1,232_a,test,not annotated
+1,233_a,train,not annotated
+1,240_a,train,not annotated
+1,241_a,train,not annotated
+1,242_a,train,not annotated
+1,243_a,train,not annotated
+1,244_a,train,not annotated
+1,245_a,train,not annotated
+1,246_a,train,not annotated
+1,248_a,train,not annotated
+1,250_a,train,not annotated
+1,251_a,train,not annotated
+1,253_a,test,not annotated
+1,256_a,train,not annotated
+1,263_a,train,not annotated
+1,264_a,test,test
+1,265_a,test,test
+1,266_a,train,train
+1,268_a,train,train
+1,269_a,test,not annotated
+1,270_a,train,not annotated
+1,272_a,train,not annotated
+1,278_a,train,not annotated
+1,280_a,test,test
+1,283_a,train,not annotated
+1,287_a,train,val
+1,288_a,train,not annotated
+1,291_a,train,train
+1,301_a,train,not annotated
+1,302_a,train,val
+1,303_a,train,not annotated
+1,304_a,train,not annotated
+1,306_a,test,not annotated
+1,308_a,train,not annotated
+1,309_a,train,not annotated
+1,322_a,train,not annotated
+1,323_a,train,not annotated
+1,330_a,train,not annotated
+1,331_a,test,not annotated
+1,332_a,test,not annotated
+1,333_a,train,not annotated
+1,335_a,train,not annotated
+1,336_a,test,not annotated
+1,337_a,train,not annotated
+1,339_a,test,not annotated
+1,340_a,train,not annotated
+1,341_a,train,not annotated
+1,342_a,train,not annotated
+1,343_a,train,not annotated
+1,344_a,train,not annotated
+1,345_a,train,not annotated
+1,346_a,train,not annotated
+1,348_a,train,not annotated
+1,349_a,train,not annotated
+1,350_a,train,not annotated
+1,352_a,train,not annotated
+1,354_a,train,not annotated
+1,357_a,train,not annotated
+1,358_a,test,not annotated
+1,359_a,train,train
+1,360_a,train,train
+1,361_a,train,val
+1,362_a,train,train
+1,363_a,test,test
+1,366_a,train,train
+1,367_a,test,test
+1,369_a,train,train
+1,370_a,train,train
+1,371_a,train,not annotated
+1,372_a,train,not annotated
+1,373_a,train,train
+1,374_a,train,train
+1,384_a,train,not annotated
+1,385_a,train,not annotated
+1,386_a,test,not annotated
+1,387_a,train,not annotated
+1,388_a,train,not annotated
+1,389_a,train,not annotated
+1,390_a,test,not annotated
+1,391_a,train,val
+1,393_a,train,train
+1,394_a,train,train
+1,395_a,train,train
+1,396_a,train,train
+1,397_a,train,train
+1,398_a,train,train
+1,399_a,test,test
+1,400_a,train,not annotated
+1,404_a,train,not annotated
+1,406_a,train,not annotated
+1,407_a,train,not annotated
+1,408_a,train,not annotated
+1,409_a,train,not annotated
+1,410_a,test,not annotated
+1,411_a,train,not annotated
+1,412_a,train,train
+1,413_a,train,train
+1,414_a,train,train
+1,415_a,train,val
+1,416_a,test,test
+1,417_a,test,test
+1,418_a,train,train
+1,420_a,train,val
+1,421_a,test,not annotated
+1,426_a,train,not annotated
+1,427_a,train,not annotated
+1,429_a,test,not annotated
+1,430_a,train,not annotated
+1,431_a,train,not annotated
+1,432_a,train,not annotated
+1,433_a,train,not annotated
+1,434_a,test,not annotated
+1,436_a,train,not annotated
+1,437_a,train,not annotated
+1,439_a,train,not annotated
+1,441_a,train,not annotated
+1,442_a,test,test
+1,443_a,test,test
+1,444_a,train,train
+1,446_a,test,test
+1,447_a,train,train
+1,448_a,train,val
+1,449_a,train,train
+1,450_a,train,not annotated
+1,451_a,train,train
+1,452_a,train,not annotated
+1,454_a,train,not annotated
+1,456_a,train,not annotated
+1,457_a,test,not annotated
+1,458_a,train,not annotated
+1,459_a,test,test
+1,460_a,train,train
+1,461_a,test,test
+1,462_a,train,train
+1,463_a,train,train
+1,464_a,train,train
+1,465_a,train,train
+1,467_a,train,not annotated
+1,469_a,train,train
+1,470_a,train,not annotated
+1,471_a,train,not annotated
+1,472_a,train,not annotated
+1,473_a,train,not annotated
+1,474_a,test,not annotated
+1,475_a,train,not annotated
+1,476_a,train,not annotated
+1,477_a,train,not annotated
+1,478_a,train,not annotated
+1,479_a,test,test
+1,480_a,train,not annotated
+1,481_a,test,test
+1,482_a,train,not annotated
+1,483_a,test,not annotated
+1,484_a,train,not annotated
+1,486_a,train,not annotated
+1,488_a,train,not annotated
+1,489_a,train,not annotated
+1,490_a,train,not annotated
+1,491_a,train,train
+1,493_a,test,not annotated
+1,494_a,train,not annotated
+1,495_a,train,not annotated
+1,496_a,test,not annotated
+1,497_a,train,not annotated
+1,498_a,train,not annotated
+1,1_h,train,not annotated
+1,3_h,train,not annotated
+1,4_h,train,not annotated
+1,6_h,train,not annotated
+1,8_h,train,not annotated
+1,9_h,train,not annotated
+1,10_h,train,not annotated
+1,11_h,train,not annotated
+1,12_h,train,not annotated
+1,14_h,train,not annotated
+1,16_h,train,not annotated
+1,17_h,train,not annotated
+1,20_h,train,not annotated
+1,21_h,test,not annotated
+1,23_h,train,not annotated
+1,24_h,train,not annotated
+1,28_h,train,not annotated
+1,29_h,train,not annotated
+1,30_h,train,not annotated
+1,31_h,train,not annotated
+1,32_h,train,not annotated
+1,35_h,test,not annotated
+1,36_h,train,not annotated
+1,39_h,train,not annotated
+1,41_h,train,not annotated
+1,44_h,train,not annotated
+1,45_h,test,not annotated
+1,46_h,test,not annotated
+1,47_h,train,not annotated
+1,48_h,train,not annotated
+1,50_h,train,not annotated
+1,52_h,train,not annotated
+1,53_h,train,not annotated
+1,54_h,train,not annotated
+1,55_h,train,not annotated
+1,58_h,train,not annotated
+1,62_h,train,not annotated
+1,63_h,train,not annotated
+1,75_h,test,not annotated
+1,94_h,train,not annotated
+1,101_h,train,not annotated
+1,102_h,test,not annotated
+1,105_h,train,not annotated
+1,122_h,train,not annotated
+1,126_h,test,not annotated
+1,128_h,test,not annotated
+1,133_h,train,not annotated
+1,134_h,train,not annotated
+1,135_h,train,not annotated
+1,137_h,test,not annotated
+1,138_h,train,not annotated
+1,139_h,train,not annotated
+1,140_h,test,not annotated
+1,142_h,train,not annotated
+1,143_h,train,not annotated
+1,145_h,train,not annotated
+1,146_h,train,not annotated
+1,148_h,train,not annotated
+1,150_h,train,not annotated
+1,152_h,train,not annotated
+1,157_h,train,not annotated
+1,161_h,test,not annotated
+1,163_h,train,not annotated
+1,164_h,test,not annotated
+1,166_h,train,not annotated
+1,173_h,train,not annotated
+1,174_h,test,not annotated
+1,175_h,train,not annotated
+1,180_h,train,not annotated
+1,182_h,train,not annotated
+1,191_h,train,not annotated
+1,194_h,train,not annotated
+1,196_h,train,not annotated
+1,197_h,test,not annotated
+1,198_h,train,not annotated
+1,199_h,test,not annotated
+1,205_h,train,not annotated
+1,206_h,train,not annotated
+1,207_h,train,not annotated
+1,208_h,train,not annotated
+1,210_h,test,not annotated
+1,211_h,train,not annotated
+1,212_h,test,not annotated
+1,214_h,train,not annotated
+1,219_h,test,not annotated
+1,220_h,train,not annotated
+1,221_h,train,not annotated
+1,222_h,train,not annotated
+1,224_h,train,not annotated
+1,225_h,train,not annotated
+1,226_h,train,not annotated
+1,227_h,train,not annotated
+1,229_h,test,not annotated
+1,230_h,train,not annotated
+1,231_h,train,not annotated
+1,232_h,train,not annotated
+1,233_h,train,not annotated
+1,234_h,train,not annotated
+1,251_h,train,not annotated
+1,258_h,train,not annotated
+1,274_h,test,not annotated
+1,287_h,train,not annotated
+1,300_h,test,not annotated
+1,366_h,train,not annotated
+1,401_h,train,not annotated
+1,403_h,train,not annotated
+1,404_h,test,not annotated
+1,405_h,train,not annotated
+1,406_h,train,not annotated
+1,407_h,train,not annotated
+1,408_h,train,not annotated
+1,409_h,test,not annotated
+1,413_h,train,not annotated
+1,414_h,train,not annotated
+1,415_h,train,not annotated
+1,416_h,train,not annotated
+1,417_h,train,not annotated
+1,418_h,train,not annotated
+1,419_h,train,not annotated
+1,420_h,test,not annotated
+1,425_h,train,not annotated
+1,426_h,train,not annotated
+1,427_h,test,not annotated
+1,428_h,test,not annotated
+1,429_h,train,not annotated
+1,430_h,test,not annotated
+1,431_h,train,not annotated
+1,432_h,test,not annotated
+1,433_h,train,not annotated
+1,434_h,train,not annotated
+1,435_h,train,not annotated
+1,436_h,train,not annotated
+1,438_h,train,not annotated
+1,439_h,train,not annotated
+1,440_h,train,not annotated
+1,441_h,train,not annotated
+1,442_h,train,not annotated
+1,443_h,train,not annotated
+1,444_h,train,not annotated
+1,445_h,train,not annotated
+1,446_h,test,not annotated
+1,447_h,train,not annotated
+1,449_h,train,not annotated
+1,451_h,train,not annotated
+1,452_h,train,not annotated
+1,453_h,test,not annotated
+1,454_h,train,not annotated
+1,455_h,test,not annotated
+1,456_h,train,not annotated
+1,470_h,train,not annotated
+1,475_h,train,not annotated
+1,478_h,test,not annotated
+1,482_h,train,not annotated
+1,483_h,train,not annotated
+1,484_h,train,not annotated
+1,485_h,train,not annotated
+1,486_h,train,not annotated
+1,487_h,test,not annotated
+1,489_h,train,not annotated
+1,490_h,train,not annotated
+1,492_h,train,not annotated
+1,494_h,train,not annotated
+1,495_h,train,not annotated
+1,497_h,train,not annotated
+1,498_h,test,not annotated
+1,499_h,train,not annotated
+1,500_h,train,not annotated
+2,1_a,test,test
+2,3_a,train,val
+2,5_a,train,train
+2,6_a,train,train
+2,7_a,test,test
+2,8_a,train,train
+2,9_a,train,train
+2,10_a,train,val
+2,12_a,train,train
+2,17_a,test,not annotated
+2,21_a,train,not annotated
+2,26_a,train,not annotated
+2,28_a,train,not annotated
+2,30_a,train,not annotated
+2,32_a,train,not annotated
+2,34_a,train,train
+2,35_a,train,not annotated
+2,37_a,train,not annotated
+2,38_a,train,not annotated
+2,39_a,train,not annotated
+2,40_a,train,not annotated
+2,41_a,train,train
+2,43_a,test,test
+2,45_a,train,not annotated
+2,48_a,train,not annotated
+2,50_a,train,not annotated
+2,51_a,train,train
+2,54_a,train,not annotated
+2,56_a,train,not annotated
+2,57_a,test,test
+2,58_a,train,not annotated
+2,59_a,train,not annotated
+2,61_a,test,not annotated
+2,62_a,train,not annotated
+2,65_a,train,train
+2,66_a,test,not annotated
+2,67_a,train,not annotated
+2,68_a,train,train
+2,69_a,train,train
+2,70_a,train,train
+2,72_a,test,test
+2,74_a,train,train
+2,75_a,test,test
+2,80_a,train,not annotated
+2,86_a,train,not annotated
+2,87_a,train,not annotated
+2,88_a,test,not annotated
+2,89_a,train,not annotated
+2,90_a,train,not annotated
+2,91_a,train,not annotated
+2,93_a,test,not annotated
+2,94_a,train,not annotated
+2,95_a,train,not annotated
+2,97_a,test,not annotated
+2,98_a,test,not annotated
+2,102_a,train,not annotated
+2,103_a,train,not annotated
+2,105_a,train,not annotated
+2,108_a,train,not annotated
+2,113_a,train,not annotated
+2,116_a,train,not annotated
+2,150_a,train,not annotated
+2,151_a,test,not annotated
+2,152_a,train,not annotated
+2,154_a,test,not annotated
+2,155_a,train,not annotated
+2,156_a,train,not annotated
+2,158_a,test,not annotated
+2,161_a,train,not annotated
+2,165_a,train,not annotated
+2,166_a,train,not annotated
+2,169_a,train,train
+2,171_a,test,not annotated
+2,172_a,train,not annotated
+2,176_a,train,val
+2,211_a,train,not annotated
+2,212_a,train,not annotated
+2,213_a,test,not annotated
+2,214_a,train,not annotated
+2,215_a,train,not annotated
+2,216_a,train,train
+2,217_a,train,not annotated
+2,219_a,train,not annotated
+2,226_a,train,not annotated
+2,230_a,train,not annotated
+2,232_a,train,not annotated
+2,233_a,test,not annotated
+2,240_a,test,not annotated
+2,241_a,train,not annotated
+2,242_a,test,not annotated
+2,243_a,train,not annotated
+2,244_a,train,not annotated
+2,245_a,train,not annotated
+2,246_a,train,not annotated
+2,248_a,train,not annotated
+2,250_a,train,not annotated
+2,251_a,train,not annotated
+2,253_a,train,not annotated
+2,256_a,train,not annotated
+2,263_a,test,not annotated
+2,264_a,train,train
+2,265_a,train,train
+2,266_a,test,test
+2,268_a,train,train
+2,269_a,train,not annotated
+2,270_a,train,not annotated
+2,272_a,test,not annotated
+2,278_a,train,not annotated
+2,280_a,train,train
+2,283_a,test,not annotated
+2,287_a,train,val
+2,288_a,train,not annotated
+2,291_a,train,train
+2,301_a,train,not annotated
+2,302_a,test,test
+2,303_a,train,not annotated
+2,304_a,train,not annotated
+2,306_a,train,not annotated
+2,308_a,train,not annotated
+2,309_a,test,not annotated
+2,322_a,test,not annotated
+2,323_a,train,not annotated
+2,330_a,train,not annotated
+2,331_a,train,not annotated
+2,332_a,train,not annotated
+2,333_a,train,not annotated
+2,335_a,train,not annotated
+2,336_a,train,not annotated
+2,337_a,train,not annotated
+2,339_a,train,not annotated
+2,340_a,train,not annotated
+2,341_a,test,not annotated
+2,342_a,train,not annotated
+2,343_a,train,not annotated
+2,344_a,train,not annotated
+2,345_a,train,not annotated
+2,346_a,train,not annotated
+2,348_a,train,not annotated
+2,349_a,test,not annotated
+2,350_a,train,not annotated
+2,352_a,test,not annotated
+2,354_a,train,not annotated
+2,357_a,test,not annotated
+2,358_a,train,not annotated
+2,359_a,test,test
+2,360_a,test,test
+2,361_a,train,train
+2,362_a,train,train
+2,363_a,train,train
+2,366_a,train,train
+2,367_a,train,val
+2,369_a,train,train
+2,370_a,train,train
+2,371_a,train,not annotated
+2,372_a,test,not annotated
+2,373_a,train,val
+2,374_a,train,train
+2,384_a,train,not annotated
+2,385_a,train,not annotated
+2,386_a,train,not annotated
+2,387_a,train,not annotated
+2,388_a,train,not annotated
+2,389_a,train,not annotated
+2,390_a,train,not annotated
+2,391_a,train,train
+2,393_a,train,train
+2,394_a,train,train
+2,395_a,test,test
+2,396_a,train,train
+2,397_a,train,train
+2,398_a,test,test
+2,399_a,train,train
+2,400_a,test,not annotated
+2,404_a,train,not annotated
+2,406_a,train,not annotated
+2,407_a,train,not annotated
+2,408_a,train,not annotated
+2,409_a,train,not annotated
+2,410_a,train,not annotated
+2,411_a,train,not annotated
+2,412_a,train,train
+2,413_a,train,val
+2,414_a,train,train
+2,415_a,test,test
+2,416_a,train,train
+2,417_a,train,train
+2,418_a,train,train
+2,420_a,train,train
+2,421_a,train,not annotated
+2,426_a,train,not annotated
+2,427_a,train,not annotated
+2,429_a,train,not annotated
+2,430_a,train,not annotated
+2,431_a,test,not annotated
+2,432_a,train,not annotated
+2,433_a,train,not annotated
+2,434_a,train,not annotated
+2,436_a,train,not annotated
+2,437_a,test,not annotated
+2,439_a,train,not annotated
+2,441_a,train,not annotated
+2,442_a,train,train
+2,443_a,train,train
+2,444_a,test,test
+2,446_a,train,train
+2,447_a,train,train
+2,448_a,train,val
+2,449_a,train,train
+2,450_a,train,not annotated
+2,451_a,train,train
+2,452_a,train,not annotated
+2,454_a,train,not annotated
+2,456_a,train,not annotated
+2,457_a,train,not annotated
+2,458_a,train,not annotated
+2,459_a,train,val
+2,460_a,train,train
+2,461_a,train,train
+2,462_a,train,train
+2,463_a,train,train
+2,464_a,train,train
+2,465_a,train,val
+2,467_a,train,not annotated
+2,469_a,test,test
+2,470_a,train,not annotated
+2,471_a,train,not annotated
+2,472_a,train,not annotated
+2,473_a,train,not annotated
+2,474_a,train,not annotated
+2,475_a,test,not annotated
+2,476_a,test,not annotated
+2,477_a,train,not annotated
+2,478_a,test,not annotated
+2,479_a,train,train
+2,480_a,test,not annotated
+2,481_a,train,train
+2,482_a,train,not annotated
+2,483_a,train,not annotated
+2,484_a,train,not annotated
+2,486_a,train,not annotated
+2,488_a,test,not annotated
+2,489_a,train,not annotated
+2,490_a,train,not annotated
+2,491_a,train,train
+2,493_a,train,not annotated
+2,494_a,test,not annotated
+2,495_a,train,not annotated
+2,496_a,train,not annotated
+2,497_a,train,not annotated
+2,498_a,test,not annotated
+2,1_h,train,not annotated
+2,3_h,train,not annotated
+2,4_h,test,not annotated
+2,6_h,test,not annotated
+2,8_h,test,not annotated
+2,9_h,test,not annotated
+2,10_h,test,not annotated
+2,11_h,train,not annotated
+2,12_h,train,not annotated
+2,14_h,train,not annotated
+2,16_h,test,not annotated
+2,17_h,test,not annotated
+2,20_h,train,not annotated
+2,21_h,train,not annotated
+2,23_h,train,not annotated
+2,24_h,test,not annotated
+2,28_h,train,not annotated
+2,29_h,train,not annotated
+2,30_h,train,not annotated
+2,31_h,train,not annotated
+2,32_h,train,not annotated
+2,35_h,train,not annotated
+2,36_h,train,not annotated
+2,39_h,test,not annotated
+2,41_h,test,not annotated
+2,44_h,train,not annotated
+2,45_h,train,not annotated
+2,46_h,train,not annotated
+2,47_h,test,not annotated
+2,48_h,train,not annotated
+2,50_h,train,not annotated
+2,52_h,test,not annotated
+2,53_h,train,not annotated
+2,54_h,train,not annotated
+2,55_h,train,not annotated
+2,58_h,train,not annotated
+2,62_h,train,not annotated
+2,63_h,train,not annotated
+2,75_h,train,not annotated
+2,94_h,train,not annotated
+2,101_h,train,not annotated
+2,102_h,train,not annotated
+2,105_h,test,not annotated
+2,122_h,test,not annotated
+2,126_h,train,not annotated
+2,128_h,train,not annotated
+2,133_h,train,not annotated
+2,134_h,train,not annotated
+2,135_h,train,not annotated
+2,137_h,train,not annotated
+2,138_h,train,not annotated
+2,139_h,test,not annotated
+2,140_h,train,not annotated
+2,142_h,train,not annotated
+2,143_h,train,not annotated
+2,145_h,train,not annotated
+2,146_h,train,not annotated
+2,148_h,test,not annotated
+2,150_h,train,not annotated
+2,152_h,train,not annotated
+2,157_h,train,not annotated
+2,161_h,train,not annotated
+2,163_h,test,not annotated
+2,164_h,train,not annotated
+2,166_h,test,not annotated
+2,173_h,test,not annotated
+2,174_h,train,not annotated
+2,175_h,train,not annotated
+2,180_h,train,not annotated
+2,182_h,train,not annotated
+2,191_h,train,not annotated
+2,194_h,train,not annotated
+2,196_h,train,not annotated
+2,197_h,train,not annotated
+2,198_h,train,not annotated
+2,199_h,train,not annotated
+2,205_h,test,not annotated
+2,206_h,train,not annotated
+2,207_h,train,not annotated
+2,208_h,train,not annotated
+2,210_h,train,not annotated
+2,211_h,test,not annotated
+2,212_h,train,not annotated
+2,214_h,train,not annotated
+2,219_h,train,not annotated
+2,220_h,train,not annotated
+2,221_h,train,not annotated
+2,222_h,train,not annotated
+2,224_h,train,not annotated
+2,225_h,train,not annotated
+2,226_h,train,not annotated
+2,227_h,test,not annotated
+2,229_h,train,not annotated
+2,230_h,train,not annotated
+2,231_h,train,not annotated
+2,232_h,train,not annotated
+2,233_h,test,not annotated
+2,234_h,train,not annotated
+2,251_h,train,not annotated
+2,258_h,train,not annotated
+2,274_h,train,not annotated
+2,287_h,train,not annotated
+2,300_h,train,not annotated
+2,366_h,train,not annotated
+2,401_h,train,not annotated
+2,403_h,test,not annotated
+2,404_h,train,not annotated
+2,405_h,test,not annotated
+2,406_h,train,not annotated
+2,407_h,train,not annotated
+2,408_h,train,not annotated
+2,409_h,train,not annotated
+2,413_h,train,not annotated
+2,414_h,train,not annotated
+2,415_h,train,not annotated
+2,416_h,train,not annotated
+2,417_h,train,not annotated
+2,418_h,train,not annotated
+2,419_h,train,not annotated
+2,420_h,train,not annotated
+2,425_h,train,not annotated
+2,426_h,test,not annotated
+2,427_h,train,not annotated
+2,428_h,train,not annotated
+2,429_h,test,not annotated
+2,430_h,train,not annotated
+2,431_h,train,not annotated
+2,432_h,train,not annotated
+2,433_h,train,not annotated
+2,434_h,train,not annotated
+2,435_h,train,not annotated
+2,436_h,test,not annotated
+2,438_h,train,not annotated
+2,439_h,train,not annotated
+2,440_h,test,not annotated
+2,441_h,train,not annotated
+2,442_h,train,not annotated
+2,443_h,test,not annotated
+2,444_h,train,not annotated
+2,445_h,train,not annotated
+2,446_h,train,not annotated
+2,447_h,train,not annotated
+2,449_h,train,not annotated
+2,451_h,train,not annotated
+2,452_h,train,not annotated
+2,453_h,train,not annotated
+2,454_h,train,not annotated
+2,455_h,train,not annotated
+2,456_h,train,not annotated
+2,470_h,train,not annotated
+2,475_h,train,not annotated
+2,478_h,train,not annotated
+2,482_h,train,not annotated
+2,483_h,test,not annotated
+2,484_h,train,not annotated
+2,485_h,train,not annotated
+2,486_h,test,not annotated
+2,487_h,train,not annotated
+2,489_h,train,not annotated
+2,490_h,train,not annotated
+2,492_h,train,not annotated
+2,494_h,train,not annotated
+2,495_h,train,not annotated
+2,497_h,test,not annotated
+2,498_h,train,not annotated
+2,499_h,train,not annotated
+2,500_h,train,not annotated
+3,1_a,train,train
+3,3_a,train,train
+3,5_a,train,train
+3,6_a,train,train
+3,7_a,train,val
+3,8_a,test,test
+3,9_a,test,test
+3,10_a,test,test
+3,12_a,train,train
+3,17_a,train,not annotated
+3,21_a,train,not annotated
+3,26_a,train,not annotated
+3,28_a,train,not annotated
+3,30_a,train,not annotated
+3,32_a,train,not annotated
+3,34_a,train,val
+3,35_a,test,not annotated
+3,37_a,train,not annotated
+3,38_a,test,not annotated
+3,39_a,train,not annotated
+3,40_a,train,not annotated
+3,41_a,train,train
+3,43_a,train,train
+3,45_a,train,not annotated
+3,48_a,test,not annotated
+3,50_a,train,not annotated
+3,51_a,train,train
+3,54_a,train,not annotated
+3,56_a,train,not annotated
+3,57_a,train,train
+3,58_a,train,not annotated
+3,59_a,train,not annotated
+3,61_a,train,not annotated
+3,62_a,train,not annotated
+3,65_a,train,train
+3,66_a,train,not annotated
+3,67_a,train,not annotated
+3,68_a,test,test
+3,69_a,test,test
+3,70_a,test,test
+3,72_a,train,val
+3,74_a,train,val
+3,75_a,train,train
+3,80_a,test,not annotated
+3,86_a,train,not annotated
+3,87_a,train,not annotated
+3,88_a,train,not annotated
+3,89_a,train,not annotated
+3,90_a,test,not annotated
+3,91_a,train,not annotated
+3,93_a,train,not annotated
+3,94_a,train,not annotated
+3,95_a,train,not annotated
+3,97_a,train,not annotated
+3,98_a,train,not annotated
+3,102_a,train,not annotated
+3,103_a,train,not annotated
+3,105_a,test,not annotated
+3,108_a,test,not annotated
+3,113_a,train,not annotated
+3,116_a,train,not annotated
+3,150_a,test,not annotated
+3,151_a,train,not annotated
+3,152_a,train,not annotated
+3,154_a,train,not annotated
+3,155_a,test,not annotated
+3,156_a,train,not annotated
+3,158_a,train,not annotated
+3,161_a,test,not annotated
+3,165_a,train,not annotated
+3,166_a,train,not annotated
+3,169_a,test,test
+3,171_a,train,not annotated
+3,172_a,train,not annotated
+3,176_a,train,train
+3,211_a,train,not annotated
+3,212_a,train,not annotated
+3,213_a,train,not annotated
+3,214_a,train,not annotated
+3,215_a,train,not annotated
+3,216_a,train,train
+3,217_a,train,not annotated
+3,219_a,test,not annotated
+3,226_a,train,not annotated
+3,230_a,test,not annotated
+3,232_a,train,not annotated
+3,233_a,train,not annotated
+3,240_a,train,not annotated
+3,241_a,train,not annotated
+3,242_a,train,not annotated
+3,243_a,train,not annotated
+3,244_a,train,not annotated
+3,245_a,train,not annotated
+3,246_a,train,not annotated
+3,248_a,train,not annotated
+3,250_a,train,not annotated
+3,251_a,train,not annotated
+3,253_a,train,not annotated
+3,256_a,train,not annotated
+3,263_a,train,not annotated
+3,264_a,train,val
+3,265_a,train,train
+3,266_a,train,train
+3,268_a,test,test
+3,269_a,train,not annotated
+3,270_a,train,not annotated
+3,272_a,train,not annotated
+3,278_a,test,not annotated
+3,280_a,train,train
+3,283_a,train,not annotated
+3,287_a,train,train
+3,288_a,train,not annotated
+3,291_a,test,test
+3,301_a,train,not annotated
+3,302_a,train,train
+3,303_a,train,not annotated
+3,304_a,train,not annotated
+3,306_a,train,not annotated
+3,308_a,train,not annotated
+3,309_a,train,not annotated
+3,322_a,train,not annotated
+3,323_a,test,not annotated
+3,330_a,train,not annotated
+3,331_a,train,not annotated
+3,332_a,train,not annotated
+3,333_a,test,not annotated
+3,335_a,test,not annotated
+3,336_a,train,not annotated
+3,337_a,train,not annotated
+3,339_a,train,not annotated
+3,340_a,test,not annotated
+3,341_a,train,not annotated
+3,342_a,train,not annotated
+3,343_a,train,not annotated
+3,344_a,test,not annotated
+3,345_a,train,not annotated
+3,346_a,test,not annotated
+3,348_a,train,not annotated
+3,349_a,train,not annotated
+3,350_a,train,not annotated
+3,352_a,train,not annotated
+3,354_a,test,not annotated
+3,357_a,train,not annotated
+3,358_a,train,not annotated
+3,359_a,train,train
+3,360_a,train,train
+3,361_a,train,train
+3,362_a,train,val
+3,363_a,train,train
+3,366_a,test,test
+3,367_a,train,train
+3,369_a,train,train
+3,370_a,test,test
+3,371_a,train,not annotated
+3,372_a,train,not annotated
+3,373_a,test,test
+3,374_a,train,train
+3,384_a,train,not annotated
+3,385_a,test,not annotated
+3,386_a,train,not annotated
+3,387_a,train,not annotated
+3,388_a,train,not annotated
+3,389_a,train,not annotated
+3,390_a,train,not annotated
+3,391_a,test,test
+3,393_a,test,test
+3,394_a,train,train
+3,395_a,train,train
+3,396_a,test,test
+3,397_a,train,train
+3,398_a,train,train
+3,399_a,train,train
+3,400_a,train,not annotated
+3,404_a,train,not annotated
+3,406_a,test,not annotated
+3,407_a,train,not annotated
+3,408_a,train,not annotated
+3,409_a,test,not annotated
+3,410_a,train,not annotated
+3,411_a,train,not annotated
+3,412_a,train,train
+3,413_a,train,val
+3,414_a,test,test
+3,415_a,train,train
+3,416_a,train,train
+3,417_a,train,train
+3,418_a,train,train
+3,420_a,train,train
+3,421_a,train,not annotated
+3,426_a,train,not annotated
+3,427_a,train,not annotated
+3,429_a,train,not annotated
+3,430_a,train,not annotated
+3,431_a,train,not annotated
+3,432_a,train,not annotated
+3,433_a,test,not annotated
+3,434_a,train,not annotated
+3,436_a,train,not annotated
+3,437_a,train,not annotated
+3,439_a,train,not annotated
+3,441_a,train,not annotated
+3,442_a,train,train
+3,443_a,train,train
+3,444_a,train,train
+3,446_a,train,train
+3,447_a,train,train
+3,448_a,test,test
+3,449_a,train,val
+3,450_a,test,not annotated
+3,451_a,train,train
+3,452_a,train,not annotated
+3,454_a,train,not annotated
+3,456_a,test,not annotated
+3,457_a,train,not annotated
+3,458_a,train,not annotated
+3,459_a,train,train
+3,460_a,train,train
+3,461_a,train,train
+3,462_a,train,train
+3,463_a,test,test
+3,464_a,train,train
+3,465_a,test,test
+3,467_a,test,not annotated
+3,469_a,train,train
+3,470_a,train,not annotated
+3,471_a,test,not annotated
+3,472_a,train,not annotated
+3,473_a,train,not annotated
+3,474_a,train,not annotated
+3,475_a,train,not annotated
+3,476_a,train,not annotated
+3,477_a,test,not annotated
+3,478_a,train,not annotated
+3,479_a,train,train
+3,480_a,train,not annotated
+3,481_a,train,val
+3,482_a,train,not annotated
+3,483_a,train,not annotated
+3,484_a,train,not annotated
+3,486_a,train,not annotated
+3,488_a,train,not annotated
+3,489_a,train,not annotated
+3,490_a,train,not annotated
+3,491_a,test,test
+3,493_a,train,not annotated
+3,494_a,train,not annotated
+3,495_a,train,not annotated
+3,496_a,train,not annotated
+3,497_a,test,not annotated
+3,498_a,train,not annotated
+3,1_h,train,not annotated
+3,3_h,train,not annotated
+3,4_h,train,not annotated
+3,6_h,train,not annotated
+3,8_h,train,not annotated
+3,9_h,train,not annotated
+3,10_h,train,not annotated
+3,11_h,test,not annotated
+3,12_h,train,not annotated
+3,14_h,test,not annotated
+3,16_h,train,not annotated
+3,17_h,train,not annotated
+3,20_h,train,not annotated
+3,21_h,train,not annotated
+3,23_h,train,not annotated
+3,24_h,train,not annotated
+3,28_h,train,not annotated
+3,29_h,test,not annotated
+3,30_h,train,not annotated
+3,31_h,test,not annotated
+3,32_h,train,not annotated
+3,35_h,train,not annotated
+3,36_h,test,not annotated
+3,39_h,train,not annotated
+3,41_h,train,not annotated
+3,44_h,train,not annotated
+3,45_h,train,not annotated
+3,46_h,train,not annotated
+3,47_h,train,not annotated
+3,48_h,train,not annotated
+3,50_h,train,not annotated
+3,52_h,train,not annotated
+3,53_h,train,not annotated
+3,54_h,test,not annotated
+3,55_h,train,not annotated
+3,58_h,test,not annotated
+3,62_h,train,not annotated
+3,63_h,test,not annotated
+3,75_h,train,not annotated
+3,94_h,train,not annotated
+3,101_h,train,not annotated
+3,102_h,train,not annotated
+3,105_h,train,not annotated
+3,122_h,train,not annotated
+3,126_h,train,not annotated
+3,128_h,train,not annotated
+3,133_h,train,not annotated
+3,134_h,train,not annotated
+3,135_h,train,not annotated
+3,137_h,train,not annotated
+3,138_h,train,not annotated
+3,139_h,train,not annotated
+3,140_h,train,not annotated
+3,142_h,train,not annotated
+3,143_h,train,not annotated
+3,145_h,test,not annotated
+3,146_h,train,not annotated
+3,148_h,train,not annotated
+3,150_h,train,not annotated
+3,152_h,train,not annotated
+3,157_h,test,not annotated
+3,161_h,train,not annotated
+3,163_h,train,not annotated
+3,164_h,train,not annotated
+3,166_h,train,not annotated
+3,173_h,train,not annotated
+3,174_h,train,not annotated
+3,175_h,test,not annotated
+3,180_h,train,not annotated
+3,182_h,train,not annotated
+3,191_h,test,not annotated
+3,194_h,test,not annotated
+3,196_h,train,not annotated
+3,197_h,train,not annotated
+3,198_h,train,not annotated
+3,199_h,train,not annotated
+3,205_h,train,not annotated
+3,206_h,train,not annotated
+3,207_h,train,not annotated
+3,208_h,train,not annotated
+3,210_h,train,not annotated
+3,211_h,train,not annotated
+3,212_h,train,not annotated
+3,214_h,test,not annotated
+3,219_h,train,not annotated
+3,220_h,test,not annotated
+3,221_h,test,not annotated
+3,222_h,train,not annotated
+3,224_h,train,not annotated
+3,225_h,test,not annotated
+3,226_h,test,not annotated
+3,227_h,train,not annotated
+3,229_h,train,not annotated
+3,230_h,train,not annotated
+3,231_h,train,not annotated
+3,232_h,test,not annotated
+3,233_h,train,not annotated
+3,234_h,train,not annotated
+3,251_h,test,not annotated
+3,258_h,test,not annotated
+3,274_h,train,not annotated
+3,287_h,test,not annotated
+3,300_h,train,not annotated
+3,366_h,train,not annotated
+3,401_h,train,not annotated
+3,403_h,train,not annotated
+3,404_h,train,not annotated
+3,405_h,train,not annotated
+3,406_h,train,not annotated
+3,407_h,test,not annotated
+3,408_h,train,not annotated
+3,409_h,train,not annotated
+3,413_h,train,not annotated
+3,414_h,train,not annotated
+3,415_h,train,not annotated
+3,416_h,train,not annotated
+3,417_h,train,not annotated
+3,418_h,train,not annotated
+3,419_h,test,not annotated
+3,420_h,train,not annotated
+3,425_h,train,not annotated
+3,426_h,train,not annotated
+3,427_h,train,not annotated
+3,428_h,train,not annotated
+3,429_h,train,not annotated
+3,430_h,train,not annotated
+3,431_h,train,not annotated
+3,432_h,train,not annotated
+3,433_h,train,not annotated
+3,434_h,test,not annotated
+3,435_h,train,not annotated
+3,436_h,train,not annotated
+3,438_h,train,not annotated
+3,439_h,train,not annotated
+3,440_h,train,not annotated
+3,441_h,train,not annotated
+3,442_h,train,not annotated
+3,443_h,train,not annotated
+3,444_h,test,not annotated
+3,445_h,test,not annotated
+3,446_h,train,not annotated
+3,447_h,test,not annotated
+3,449_h,train,not annotated
+3,451_h,train,not annotated
+3,452_h,train,not annotated
+3,453_h,train,not annotated
+3,454_h,train,not annotated
+3,455_h,train,not annotated
+3,456_h,train,not annotated
+3,470_h,train,not annotated
+3,475_h,test,not annotated
+3,478_h,train,not annotated
+3,482_h,test,not annotated
+3,483_h,train,not annotated
+3,484_h,train,not annotated
+3,485_h,train,not annotated
+3,486_h,train,not annotated
+3,487_h,train,not annotated
+3,489_h,train,not annotated
+3,490_h,train,not annotated
+3,492_h,train,not annotated
+3,494_h,test,not annotated
+3,495_h,test,not annotated
+3,497_h,train,not annotated
+3,498_h,train,not annotated
+3,499_h,test,not annotated
+3,500_h,train,not annotated
+4,1_a,train,val
+4,3_a,train,val
+4,5_a,train,train
+4,6_a,train,train
+4,7_a,train,train
+4,8_a,train,train
+4,9_a,train,val
+4,10_a,train,val
+4,12_a,train,train
+4,17_a,train,not annotated
+4,21_a,test,not annotated
+4,26_a,test,not annotated
+4,28_a,test,not annotated
+4,30_a,test,not annotated
+4,32_a,train,not annotated
+4,34_a,test,test
+4,35_a,train,not annotated
+4,37_a,train,not annotated
+4,38_a,train,not annotated
+4,39_a,train,not annotated
+4,40_a,test,not annotated
+4,41_a,train,train
+4,43_a,train,train
+4,45_a,train,not annotated
+4,48_a,train,not annotated
+4,50_a,train,not annotated
+4,51_a,train,train
+4,54_a,train,not annotated
+4,56_a,train,not annotated
+4,57_a,train,train
+4,58_a,test,not annotated
+4,59_a,train,not annotated
+4,61_a,train,not annotated
+4,62_a,test,not annotated
+4,65_a,train,val
+4,66_a,train,not annotated
+4,67_a,train,not annotated
+4,68_a,train,train
+4,69_a,train,val
+4,70_a,train,train
+4,72_a,train,train
+4,74_a,train,train
+4,75_a,train,train
+4,80_a,train,not annotated
+4,86_a,test,not annotated
+4,87_a,train,not annotated
+4,88_a,train,not annotated
+4,89_a,train,not annotated
+4,90_a,train,not annotated
+4,91_a,train,not annotated
+4,93_a,train,not annotated
+4,94_a,test,not annotated
+4,95_a,test,not annotated
+4,97_a,train,not annotated
+4,98_a,train,not annotated
+4,102_a,train,not annotated
+4,103_a,test,not annotated
+4,105_a,train,not annotated
+4,108_a,train,not annotated
+4,113_a,test,not annotated
+4,116_a,test,not annotated
+4,150_a,train,not annotated
+4,151_a,train,not annotated
+4,152_a,train,not annotated
+4,154_a,train,not annotated
+4,155_a,train,not annotated
+4,156_a,test,not annotated
+4,158_a,train,not annotated
+4,161_a,train,not annotated
+4,165_a,test,not annotated
+4,166_a,train,not annotated
+4,169_a,train,train
+4,171_a,train,not annotated
+4,172_a,train,not annotated
+4,176_a,test,test
+4,211_a,train,not annotated
+4,212_a,train,not annotated
+4,213_a,train,not annotated
+4,214_a,train,not annotated
+4,215_a,train,not annotated
+4,216_a,train,train
+4,217_a,train,not annotated
+4,219_a,train,not annotated
+4,226_a,test,not annotated
+4,230_a,train,not annotated
+4,232_a,train,not annotated
+4,233_a,train,not annotated
+4,240_a,train,not annotated
+4,241_a,test,not annotated
+4,242_a,train,not annotated
+4,243_a,train,not annotated
+4,244_a,train,not annotated
+4,245_a,train,not annotated
+4,246_a,train,not annotated
+4,248_a,train,not annotated
+4,250_a,test,not annotated
+4,251_a,train,not annotated
+4,253_a,train,not annotated
+4,256_a,test,not annotated
+4,263_a,train,not annotated
+4,264_a,train,train
+4,265_a,train,train
+4,266_a,train,train
+4,268_a,train,train
+4,269_a,train,not annotated
+4,270_a,train,not annotated
+4,272_a,train,not annotated
+4,278_a,train,not annotated
+4,280_a,train,val
+4,283_a,train,not annotated
+4,287_a,train,train
+4,288_a,test,not annotated
+4,291_a,train,val
+4,301_a,test,not annotated
+4,302_a,train,train
+4,303_a,train,not annotated
+4,304_a,train,not annotated
+4,306_a,train,not annotated
+4,308_a,train,not annotated
+4,309_a,train,not annotated
+4,322_a,train,not annotated
+4,323_a,train,not annotated
+4,330_a,test,not annotated
+4,331_a,train,not annotated
+4,332_a,train,not annotated
+4,333_a,train,not annotated
+4,335_a,train,not annotated
+4,336_a,train,not annotated
+4,337_a,train,not annotated
+4,339_a,train,not annotated
+4,340_a,train,not annotated
+4,341_a,train,not annotated
+4,342_a,train,not annotated
+4,343_a,test,not annotated
+4,344_a,train,not annotated
+4,345_a,train,not annotated
+4,346_a,train,not annotated
+4,348_a,train,not annotated
+4,349_a,train,not annotated
+4,350_a,train,not annotated
+4,352_a,train,not annotated
+4,354_a,train,not annotated
+4,357_a,train,not annotated
+4,358_a,train,not annotated
+4,359_a,train,train
+4,360_a,train,train
+4,361_a,test,test
+4,362_a,test,test
+4,363_a,train,train
+4,366_a,train,val
+4,367_a,train,train
+4,369_a,train,train
+4,370_a,train,train
+4,371_a,train,not annotated
+4,372_a,train,not annotated
+4,373_a,train,train
+4,374_a,train,train
+4,384_a,test,not annotated
+4,385_a,train,not annotated
+4,386_a,train,not annotated
+4,387_a,train,not annotated
+4,388_a,test,not annotated
+4,389_a,train,not annotated
+4,390_a,train,not annotated
+4,391_a,train,train
+4,393_a,train,train
+4,394_a,train,val
+4,395_a,train,train
+4,396_a,train,train
+4,397_a,train,val
+4,398_a,train,train
+4,399_a,train,train
+4,400_a,train,not annotated
+4,404_a,test,not annotated
+4,406_a,train,not annotated
+4,407_a,test,not annotated
+4,408_a,train,not annotated
+4,409_a,train,not annotated
+4,410_a,train,not annotated
+4,411_a,train,not annotated
+4,412_a,test,test
+4,413_a,train,train
+4,414_a,train,train
+4,415_a,train,train
+4,416_a,train,train
+4,417_a,train,train
+4,418_a,test,test
+4,420_a,test,test
+4,421_a,train,not annotated
+4,426_a,train,not annotated
+4,427_a,train,not annotated
+4,429_a,train,not annotated
+4,430_a,test,not annotated
+4,431_a,train,not annotated
+4,432_a,train,not annotated
+4,433_a,train,not annotated
+4,434_a,train,not annotated
+4,436_a,test,not annotated
+4,437_a,train,not annotated
+4,439_a,test,not annotated
+4,441_a,test,not annotated
+4,442_a,train,train
+4,443_a,train,train
+4,444_a,train,train
+4,446_a,train,train
+4,447_a,test,test
+4,448_a,train,train
+4,449_a,test,test
+4,450_a,train,not annotated
+4,451_a,test,test
+4,452_a,test,not annotated
+4,454_a,test,not annotated
+4,456_a,train,not annotated
+4,457_a,train,not annotated
+4,458_a,train,not annotated
+4,459_a,train,train
+4,460_a,train,train
+4,461_a,train,train
+4,462_a,test,test
+4,463_a,train,train
+4,464_a,test,test
+4,465_a,train,train
+4,467_a,train,not annotated
+4,469_a,train,train
+4,470_a,train,not annotated
+4,471_a,train,not annotated
+4,472_a,test,not annotated
+4,473_a,train,not annotated
+4,474_a,train,not annotated
+4,475_a,train,not annotated
+4,476_a,train,not annotated
+4,477_a,train,not annotated
+4,478_a,train,not annotated
+4,479_a,train,val
+4,480_a,train,not annotated
+4,481_a,train,train
+4,482_a,test,not annotated
+4,483_a,train,not annotated
+4,484_a,test,not annotated
+4,486_a,test,not annotated
+4,488_a,train,not annotated
+4,489_a,test,not annotated
+4,490_a,train,not annotated
+4,491_a,train,train
+4,493_a,train,not annotated
+4,494_a,train,not annotated
+4,495_a,train,not annotated
+4,496_a,train,not annotated
+4,497_a,train,not annotated
+4,498_a,train,not annotated
+4,1_h,train,not annotated
+4,3_h,train,not annotated
+4,4_h,train,not annotated
+4,6_h,train,not annotated
+4,8_h,train,not annotated
+4,9_h,train,not annotated
+4,10_h,train,not annotated
+4,11_h,train,not annotated
+4,12_h,test,not annotated
+4,14_h,train,not annotated
+4,16_h,train,not annotated
+4,17_h,train,not annotated
+4,20_h,train,not annotated
+4,21_h,train,not annotated
+4,23_h,test,not annotated
+4,24_h,train,not annotated
+4,28_h,test,not annotated
+4,29_h,train,not annotated
+4,30_h,train,not annotated
+4,31_h,train,not annotated
+4,32_h,test,not annotated
+4,35_h,train,not annotated
+4,36_h,train,not annotated
+4,39_h,train,not annotated
+4,41_h,train,not annotated
+4,44_h,train,not annotated
+4,45_h,train,not annotated
+4,46_h,train,not annotated
+4,47_h,train,not annotated
+4,48_h,train,not annotated
+4,50_h,test,not annotated
+4,52_h,train,not annotated
+4,53_h,train,not annotated
+4,54_h,train,not annotated
+4,55_h,train,not annotated
+4,58_h,train,not annotated
+4,62_h,train,not annotated
+4,63_h,train,not annotated
+4,75_h,train,not annotated
+4,94_h,test,not annotated
+4,101_h,train,not annotated
+4,102_h,train,not annotated
+4,105_h,train,not annotated
+4,122_h,train,not annotated
+4,126_h,train,not annotated
+4,128_h,train,not annotated
+4,133_h,train,not annotated
+4,134_h,test,not annotated
+4,135_h,test,not annotated
+4,137_h,train,not annotated
+4,138_h,test,not annotated
+4,139_h,train,not annotated
+4,140_h,train,not annotated
+4,142_h,test,not annotated
+4,143_h,train,not annotated
+4,145_h,train,not annotated
+4,146_h,test,not annotated
+4,148_h,train,not annotated
+4,150_h,test,not annotated
+4,152_h,train,not annotated
+4,157_h,train,not annotated
+4,161_h,train,not annotated
+4,163_h,train,not annotated
+4,164_h,train,not annotated
+4,166_h,train,not annotated
+4,173_h,train,not annotated
+4,174_h,train,not annotated
+4,175_h,train,not annotated
+4,180_h,train,not annotated
+4,182_h,train,not annotated
+4,191_h,train,not annotated
+4,194_h,train,not annotated
+4,196_h,train,not annotated
+4,197_h,train,not annotated
+4,198_h,test,not annotated
+4,199_h,train,not annotated
+4,205_h,train,not annotated
+4,206_h,train,not annotated
+4,207_h,test,not annotated
+4,208_h,train,not annotated
+4,210_h,train,not annotated
+4,211_h,train,not annotated
+4,212_h,train,not annotated
+4,214_h,train,not annotated
+4,219_h,train,not annotated
+4,220_h,train,not annotated
+4,221_h,train,not annotated
+4,222_h,train,not annotated
+4,224_h,train,not annotated
+4,225_h,train,not annotated
+4,226_h,train,not annotated
+4,227_h,train,not annotated
+4,229_h,train,not annotated
+4,230_h,train,not annotated
+4,231_h,test,not annotated
+4,232_h,train,not annotated
+4,233_h,train,not annotated
+4,234_h,train,not annotated
+4,251_h,train,not annotated
+4,258_h,train,not annotated
+4,274_h,train,not annotated
+4,287_h,train,not annotated
+4,300_h,train,not annotated
+4,366_h,train,not annotated
+4,401_h,train,not annotated
+4,403_h,train,not annotated
+4,404_h,train,not annotated
+4,405_h,train,not annotated
+4,406_h,test,not annotated
+4,407_h,train,not annotated
+4,408_h,train,not annotated
+4,409_h,train,not annotated
+4,413_h,test,not annotated
+4,414_h,train,not annotated
+4,415_h,train,not annotated
+4,416_h,test,not annotated
+4,417_h,train,not annotated
+4,418_h,train,not annotated
+4,419_h,train,not annotated
+4,420_h,train,not annotated
+4,425_h,train,not annotated
+4,426_h,train,not annotated
+4,427_h,train,not annotated
+4,428_h,train,not annotated
+4,429_h,train,not annotated
+4,430_h,train,not annotated
+4,431_h,test,not annotated
+4,432_h,train,not annotated
+4,433_h,test,not annotated
+4,434_h,train,not annotated
+4,435_h,test,not annotated
+4,436_h,train,not annotated
+4,438_h,test,not annotated
+4,439_h,test,not annotated
+4,440_h,train,not annotated
+4,441_h,test,not annotated
+4,442_h,test,not annotated
+4,443_h,train,not annotated
+4,444_h,train,not annotated
+4,445_h,train,not annotated
+4,446_h,train,not annotated
+4,447_h,train,not annotated
+4,449_h,test,not annotated
+4,451_h,test,not annotated
+4,452_h,train,not annotated
+4,453_h,train,not annotated
+4,454_h,test,not annotated
+4,455_h,train,not annotated
+4,456_h,test,not annotated
+4,470_h,train,not annotated
+4,475_h,train,not annotated
+4,478_h,train,not annotated
+4,482_h,train,not annotated
+4,483_h,train,not annotated
+4,484_h,test,not annotated
+4,485_h,train,not annotated
+4,486_h,train,not annotated
+4,487_h,train,not annotated
+4,489_h,test,not annotated
+4,490_h,test,not annotated
+4,492_h,train,not annotated
+4,494_h,train,not annotated
+4,495_h,train,not annotated
+4,497_h,train,not annotated
+4,498_h,train,not annotated
+4,499_h,train,not annotated
+4,500_h,test,not annotated
